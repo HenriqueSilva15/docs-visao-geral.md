@@ -59,12 +59,6 @@ Especificar os requisitos funcionais (`RF-01` a `RF-05`) e requisitos não funci
 | 31/08/2026 | Henrique Silva e João Paulo | Consolidar o escopo em cinco requisitos funcionais centrais (`RF-01` a `RF-05`) | Escrever `docs/requisitos/requisitos.md` e montar a estrutura HTML/CSS/JS |
 | 12/09/2026 | Henrique Silva e João Paulo | Manter persistência fora do escopo inicial para focar na lógica de torneio | Avançar para a modelagem estrutural e comportamental na Sprint 3 |
 
-## 10. Reunioes e acompanhamento
-| Data | Participantes | Decisoes | Encaminhamentos |
-|------|---------------|----------|-----------------|
-| 31/08/2026 | Henrique Silva e Otávio Augusto | Consolidar o escopo em cinco requisitos funcionais centrais (`RF-01` a `RF-05`) | Escrever `docs/requisitos/requisitos.md` e montar a estrutura HTML/CSS/JS |
-| 12/09/2026 | Henrique Silva e Otávio Augusto | Manter persistência fora do escopo inicial para focar na lógica de torneio | Avançar para a modelagem estrutural e comportamental na Sprint 3 |
-
 ## 11. Revisao do incremento
 - O que foi concluido: Especificação de `RF-01` a `RF-05` e requisitos não funcionais, critérios de aceitação e estrutura inicial da aplicação web.
 - O que nao foi concluido: Modelagem formal de classes/fluxos e regras refinadas de pontuação/desempate, previstas para as próximas sprints.
