@@ -51,7 +51,13 @@ Definir com precisão o problema da gestão de torneios esportivos amadores, est
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #1, #2, #3 — Definição da visão, backlog e estrutura do repositório | Commits no branch `main` do repositório `HenriqueSilva15/docs-visao-geral.md` |
-| Otávio Augusto | #1, #2, #3 — Apoio na definição do domínio, revisão e organização inicial | Participação no planejamento e registro das entregas do grupo |
+| João Paulo | #1, #2, #3 — Apoio na definição do domínio, revisão e organização inicial | Participação no planejamento e registro das entregas do grupo |
+
+## 10. Reunioes e acompanhamento
+| Data | Participantes | Decisoes | Encaminhamentos |
+|------|---------------|----------|-----------------|
+| 12/08/2026 | Henrique Silva e João Paulo | Adotar aplicação web client-side e organizar tarefas no GitHub Projects | Redigir `docs/visao-geral.md`, `docs/backlog-produto.md` e `src/index.html` |
+| 22/08/2026 | Henrique Silva e João Paulo | Revisar estrutura inicial para fechamento da Sprint 1 | Conferir links do `README.md` e preparar a especificação de requisitos da Sprint 2 |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
