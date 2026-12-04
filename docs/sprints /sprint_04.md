@@ -20,8 +20,8 @@ Organizar internamente a solução com base em princípios de responsabilidade, 
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #9 | Criar `docs/projeto/decisoes-de-projeto.md` com decisões e trade-offs | Henrique Silva e Otávio Augusto | Decisões de projeto registradas com contexto, justificativa e consequências | Concluído |
-| #10 | Separar responsabilidades de interface, lógica de classificação e estado em `src/index.html` | Henrique Silva e Otávio Augusto | Funções de atualização da UI separadas do processamento de estatísticas | Concluído |
+| #9 | Criar `docs/projeto/decisoes-de-projeto.md` com decisões e trade-offs | Henrique Silva e João Paulo | Decisões de projeto registradas com contexto, justificativa e consequências | Concluído |
+| #10 | Separar responsabilidades de interface, lógica de classificação e estado em `src/index.html` | Henrique Silva e João Paulo | Funções de atualização da UI separadas do processamento de estatísticas | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/projeto/decisoes-de-projeto.md`
@@ -49,13 +49,13 @@ Organizar internamente a solução com base em princípios de responsabilidade, 
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #9, #10 — Redação das decisões de projeto e refatoração do script | Commits no branch `main` referentes a `docs/projeto/` e `src/index.html` |
-| Otávio Augusto | #9, #10 — Análise de trade-offs, coesão/acoplamento e revisão | Participação na discussão das decisões e conferência da entrega |
+| João Paulo | #9, #10 — Análise de trade-offs, coesão/acoplamento e revisão | Participação na discussão das decisões e conferência da entrega |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
 |------|---------------|----------|-----------------|
-| 03/10/2026 | Henrique Silva e Otávio Augusto | Manter HTML/CSS/JS puro sem backend nesta versão e separar UI do cálculo | Escrever `docs/projeto/decisoes-de-projeto.md` e refatorar funções em `src/index.html` |
-| 11/10/2026 | Henrique Silva e Otávio Augusto | Encapsular o cálculo de pontuação em estratégia dedicada na próxima sprint | Avançar para a Sprint 5 com foco no padrão *Strategy* |
+| 03/10/2026 | Henrique Silva e João Paulo | Manter HTML/CSS/JS puro sem backend nesta versão e separar UI do cálculo | Escrever `docs/projeto/decisoes-de-projeto.md` e refatorar funções em `src/index.html` |
+| 11/10/2026 | Henrique Silva e João Paulo | Encapsular o cálculo de pontuação em estratégia dedicada na próxima sprint | Avançar para a Sprint 5 com foco no padrão *Strategy* |
 
 ## 11. Revisao do incremento
 - O que foi concluido: Registro das decisões de projeto em `docs/projeto/decisoes-de-projeto.md` e separação de responsabilidades no código.
