@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestão de Torneios Esportivos Amadores</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; }
+    body { background-color: #f4f7f6; color: #333; padding: 20px; }
+    header { background: #1b4332; color: white; padding: 20px; text-align: center; border-radius: 8px; margin-bottom: 20px; }
+    h1 { margin-bottom: 5px; }
+    .container { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 1200px; margin: 0 auto; }
+    @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+    h2 { border-bottom: 2px solid #2d6a4f; padding-bottom: 8px; margin-bottom: 15px; color: #2d6a4f; font-size: 1.2rem; }
+    .form-group { margin-bottom: 12px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input, select, button { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+    button { background: #2d6a4f; color: white; border: none; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 5px; }
+    button:hover { background: #1b4332; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+    th, td { text-align: center; padding: 8px; border-bottom: 1px solid #ddd; }
+    th { background: #d8f3dc; color: #1b4332; }
+    tr:nth-child(even) { background: #f8f9fa; }
+    .match-row { display: flex; align-items: center; justify-content: space-between; padding: 8px; background: #e9ecef; border-radius: 6px; margin-bottom: 8px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏆 Gestão de Torneios Esportivos Amadores</h1>
+    <p>Painel Administrativo & Tabela de Classificação Pública em Tempo Real</p>
+  </header>
+
+  <div class="container">
+    
+    <div>
+      <div class="card">
+        <h2>1. Cadastrar Equipe (RF-01)</h2>
+        <form id="form-equipe">
+          <div class="form-group">
+            <label for="nome-equipe">Nome do Time:</label>
+            <input type="text" id="nome-equipe" placeholder="Ex: Grêmio Esportivo UFLA" required>
+          </div>
+          <button type="submit">Cadastrar Equipe</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>2. Registrar Partida e Placar (RF-02 / RF-03)</h2>
+        <form id="form-partida">
+          <div class="form-group">
+            <label for="time-casa">Time Mandante:</label>
+            <select id="time-casa" required><option value="">Selecione...</option></select>
+          </div>
+          <div class="form-group">
+            <label for="gols-casa">Gols Mandante:</label>
+            <input type="number" id="gols-casa" min="0" value="0" required>
+          </div>
+          <div class="form-group">
+            <label for="time-visitante">Time Visitante:</label>
+            <select id="time-visitante" required><option value="">Selecione...</option></select>
+          </div>
+          <div class="form-group">
+            <label for="gols-visitante">Gols Visitante:</label>
+            <input type="number" id="gols-visitante" min="0" value="0" required>
+          </div>
+          <button type="submit">Lançar Placar e Recalcular Tabela</button>
+        </form>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h2>📊 Tabela de Classificação (RF-04 / RF-05)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Pos</th>
+              <th>Equipe</th>
+              <th>Pts</th>
+              <th>J</th>
+              <th>V</th>
+              <th>E</th>
+              <th>D</th>
+              <th>GP</th>
+              <th>GC</th>
+              <th>SG</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-corpo">
+            <tr><td colspan="10">Nenhuma equipe cadastrada ainda.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>⚽ Jogos Realizados</h2>
+        <ul id="lista-jogos" style="list-style: none;">
+          <li style="color: #777;">Nenhum jogo registrado.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    class PontosCorridosFutebolStrategy {
+      calcularPontos(vitorias, empates) {
+        return (vitorias * 3) + (empates * 1);
+      }
+    }
+
+    class TabelaClassificacaoService {
+      constructor(criterioStrategy) {
+        this.strategy = criterioStrategy;
+      }
+
+      processarTabela(equipes, partidas) {
+        const tabela = {};
+        equipes.forEach(eq => {
+          tabela[eq] = { nome: eq, pontos: 0, jogos: 0, vitorias: 0, empates: 0, derrotas: 0, gp: 0, gc: 0, sg: 0 };
+        });
+
+        partidas.forEach(p => {
+          const casa = tabela[p.casa];
+          const visitante = tabela[p.visitante];
+          if (!casa || !visitante) return;
+
+          casa.jogos++;
+          visitante.jogos++;
+          casa.gp += p.golsCasa;
+          casa.gc += p.golsVisitante;
+          visitante.gp += p.golsVisitante;
+          visitante.gc += p.golsCasa;
+
+          if (p.golsCasa > p.golsVisitante) {
+            casa.vitorias++;
+            visitante.derrotas++;
+          } else if (p.golsCasa < p.golsVisitante) {
+            visitante.vitorias++;
+            casa.derrotas++;
+          } else {
+            casa.empates++;
+            visitante.empates++;
+          }
+        });
+
+        Object.values(tabela).forEach(eq => {
+          eq.pontos = this.strategy.calcularPontos(eq.vitorias, eq.empates);
+          eq.sg = eq.gp - eq.gc;
+        });
+
+        return Object.values(tabela).sort((a, b) => {
+          if (b.pontos !== a.pontos) return b.pontos - a.pontos;
+          if (b.sg !== a.sg) return b.sg - a.sg;
+          return b.vitorias - a.vitorias;
+        });
+      }
+    }
+
+    const equipes = [];
+    const partidas = [];
+    const classificacaoService = new TabelaClassificacaoService(new PontosCorridosFutebolStrategy());
+
+    const formEquipe = document.getElementById('form-equipe');
+    const formPartida = document.getElementById('form-partida');
+    const selectCasa = document.getElementById('time-casa');
+    const selectVisitante = document.getElementById('time-visitante');
+    const tabelaCorpo = document.getElementById('tabela-corpo');
+    const listaJogos = document.getElementById('lista-jogos');
+
+    formEquipe.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nomeInput = document.getElementById('nome-equipe');
+      const nome = nomeInput.value.trim();
+
+      if (nome && !equipes.includes(nome)) {
+        equipes.push(nome);
+        atualizarSelects();
+        atualizarTabela();
+        nomeInput.value = '';
+      } else {
+        alert('Time já cadastrado ou nome inválido!');
+      }
+    });
+
+    formPartida.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const casa = selectCasa.value;
+      const visitante = selectVisitante.value;
+      const golsCasa = parseInt(document.getElementById('gols-casa').value);
+      const golsVisitante = parseInt(document.getElementById('gols-visitante').value);
+
+      if (casa === visitante) {
+        alert('Selecione times diferentes para a partida!');
+        return;
+      }
+
+      partidas.push({ casa, visitante, golsCasa, golsVisitante });
+      atualizarTabela();
+      atualizarListaJogos();
+      
+      document.getElementById('gols-casa').value = 0;
+      document.getElementById('gols-visitante').value = 0;
+    });
+
+    function atualizarSelects() {
+      selectCasa.innerHTML = '<option value="">Selecione...</option>';
+      selectVisitante.innerHTML = '<option value="">Selecione...</option>';
+      equipes.forEach(eq => {
+        selectCasa.innerHTML += `<option value="${eq}">${eq}</option>`;
+        selectVisitante.innerHTML += `<option value="${eq}">${eq}</option>`;
+      });
+    }
+
+    function atualizarTabela() {
+      const tabelaOrdenada = classificacaoService.processarTabela(equipes, partidas);
+      
+      if (tabelaOrdenada.length === 0) {
+        tabelaCorpo.innerHTML = '<tr><td colspan="10">Nenhuma equipe cadastrada ainda.</td></tr>';
+        return;
+      }
+
+      tabelaCorpo.innerHTML = '';
+      tabelaOrdenada.forEach((eq, index) => {
+        tabelaCorpo.innerHTML += `
+          <tr>
+            <td><strong>${index + 1}º</strong></td>
+            <td>${eq.nome}</td>
+            <td><strong>${eq.pontos}</strong></td>
+            <td>${eq.jogos}</td>
+            <td>${eq.vitorias}</td>
+            <td>${eq.empates}</td>
+            <td>${eq.derrotas}</td>
+            <td>${eq.gp}</td>
+            <td>${eq.gc}</td>
+            <td>${eq.sg > 0 ? '+' + eq.sg : eq.sg}</td>
+          </tr>
+        `;
+      });
+    }
+
+    function atualizarListaJogos() {
+      if (partidas.length === 0) {
+        listaJogos.innerHTML = '<li style="color: #777;">Nenhum jogo registrado.</li>';
+        return;
+      }
+
+      listaJogos.innerHTML = '';
+      partidas.forEach(p => {
+        listaJogos.innerHTML += `
+          <li class="match-row">
+            <span><strong>${p.casa}</strong> ${p.golsCasa} x ${p.golsVisitante} <strong>${p.visitante}</strong></span>
+            <span style="color: #2d6a4f; font-weight: bold;">Finalizado</span>
+          </li>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>
