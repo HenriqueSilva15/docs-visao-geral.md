@@ -20,8 +20,8 @@ Planejar os casos de teste (`CT-01` a `CT-06`) vinculados aos requisitos `RF-01`
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #18 | Elaborar plano e casos de teste (`CT-01` a `CT-06`) para `RF-01` a `RF-05` | Henrique Silva e Otávio Augusto | Tabela de casos de teste com requisito, cenário/entrada e resultado esperado | Concluído |
-| #19 | Executar testes em `src/index.html` e aplicar correções necessárias | Henrique Silva e Otávio Augusto | Cenários testados e ajuste do reset CSS (`*`) aplicado em `src/index.html` | Concluído |
+| #18 | Elaborar plano e casos de teste (`CT-01` a `CT-06`) para `RF-01` a `RF-05` | Henrique Silva e João Paulo | Tabela de casos de teste com requisito, cenário/entrada e resultado esperado | Concluído |
+| #19 | Executar testes em `src/index.html` e aplicar correções necessárias | Henrique Silva e João Paulo | Cenários testados e ajuste do reset CSS (`*`) aplicado em `src/index.html` | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/teste/plano-de-testes.md`
@@ -49,13 +49,13 @@ Planejar os casos de teste (`CT-01` a `CT-06`) vinculados aos requisitos `RF-01`
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #18, #19 — Elaboração dos casos de teste e correção em `src/index.html` | Commits no branch `main` referentes aos testes e `src/index.html` |
-| Otávio Augusto | #18, #19 — Execução de cenários de teste e conferência dos resultados esperados | Participação nos testes e validação do comportamento |
+| João Paulo | #18, #19 — Execução de cenários de teste e conferência dos resultados esperados | Participação nos testes e validação do comportamento |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
 |------|---------------|----------|-----------------|
-| 12/11/2026 | Henrique Silva e Otávio Augusto | Cobrir casos válidos e inválidos (duplicidade e mesmo time) em `CT-01` a `CT-06` | Redigir o plano de testes e rodar os cenários no navegador |
-| 19/11/2026 | Henrique Silva e Otávio Augusto | Consolidar os resultados finais e registrar o uso de IA na Sprint 8 | Preparar `evidencias_de_teste.md` e `uso_de_IA.md` |
+| 12/11/2026 | Henrique Silva e João Paulo | Cobrir casos válidos e inválidos (duplicidade e mesmo time) em `CT-01` a `CT-06` | Redigir o plano de testes e rodar os cenários no navegador |
+| 19/11/2026 | Henrique Silva e João Paulo | Consolidar os resultados finais e registrar o uso de IA na Sprint 8 | Preparar evidências de testes e registro de uso de IA |
 
 ## 11. Revisao do incremento
 - O que foi concluido: Planejamento dos casos de teste (`CT-01` a `CT-06`), execução inicial e ajuste do reset CSS em `src/index.html`.
