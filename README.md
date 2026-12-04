@@ -4,7 +4,7 @@ Aplicação web client-side para apoio à organização de torneios esportivos a
 
 ## Integrantes
 - Henrique Silva
-- Otávio Augusto
+- João Paulo
 
 ## Tecnologias Utilizadas
 - HTML5, CSS3 e JavaScript puro (execução no navegador / client-side)
