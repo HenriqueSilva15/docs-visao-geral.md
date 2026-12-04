@@ -20,10 +20,9 @@ Consolidar a aplicação e a documentação do repositório, registrar as evidê
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #20 | Registrar evidências de testes e uso de IA (`NotebookLM` + `Gemini`) | Henrique Silva e Otávio Augusto | Resultados dos testes, limitações, síntese das sprints e uso de IA documentados | Concluído |
-| #21 | Atualizar `README.md`, autoavaliação e slides em `docs/apresentacao/` | Henrique Silva e Otávio Augusto | Links no `README.md`, PDF em `docs/apresentacao/` e `rubrica/autoavaliacao-entregas.md` prontos | Concluído |
-| #22 | Inserir link do vídeo no YouTube e gerar tag `versao-final` | Henrique Silva e Otávio Augusto | Link público ou não listado do vídeo (até 10 min) no `README.md` e tag `versao-final` criada | Em andamento |
-
+| #20 | Registrar evidências de testes e uso de IA (`NotebookLM` + `Gemini`) | Henrique Silva e João Paulo | Resultados dos testes, limitações, síntese das sprints e uso de IA documentados | Concluído |
+| #21 | Atualizar `README.md`, autoavaliação e slides em `docs/apresentacao/` | Henrique Silva e João Paulo | Links no `README.md`, PDF em `docs/apresentacao/` e `rubrica/autoavaliacao-entregas.md` prontos | Concluído |
+| #22 | Inserir link do vídeo no YouTube e gerar tag `versao-final` | Henrique Silva e João Paulo | Link público ou não listado do vídeo (até 10 min) no `README.md` e tag `versao-final` criada | Em andamento |
 ## 5. Artefato central da disciplina
 - Arquivo: Evidências de testes, `docs/uso_de_IA.md` e `rubrica/autoavaliacao-entregas.md`
 - Conteudo produzido: Consolidação dos resultados de teste, defeitos/correções, situação dos requisitos, limitações conhecidas, síntese das sprints, declaração do uso do NotebookLM e Gemini e autoavaliação.
@@ -51,7 +50,14 @@ Consolidar a aplicação e a documentação do repositório, registrar as evidê
 | Entrega final | #22 | `README.md`, `src/index.html` | Commit no branch `main` e tag `versao-final` |
 
 ## 9. Evidencias de colaboracao
+## 9. Evidencias de colaboracao
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #20, #21, #22 — Consolidação da documentação, código, sprints e preparação da entrega | Commits no branch `main` do repositório `HenriqueSilva15/docs-visao-geral.md` |
-| João Paulo| #20, #21, #22 — Revis
+| João Paulo | #20, #21, #22 — Revisão final da documentação, testes, uso de IA e apoio na entrega | Participação na revisão técnica e conferência da entrega final |
+
+## 10. Reunioes e acompanhamento
+| Data | Participantes | Decisoes | Encaminhamentos |
+|------|---------------|----------|-----------------|
+| 22/11/2026 | Henrique Silva e João Paulo | Consolidar evidências de testes, registrar uso do NotebookLM e Gemini e organizar os slides em `docs/apresentacao/` | Redigir documentos finais, atualizar `README.md` e `rubrica/autoavaliacao-entregas.md` |
+| 29/11/2026 | Henrique Silva e João Paulo | Revisar os arquivos de `docs/sprints/` e preparar o encerramento do repositório | Gravar o vídeo de apresentação (até 10 min), inserir o link no `README.md` e criar a tag `versao-final` |
