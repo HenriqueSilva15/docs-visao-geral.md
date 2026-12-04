@@ -20,8 +20,8 @@ Explicitar a organização global da aplicação em camadas lógicas, responsabi
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #16 | Criar `docs/arquitetura/arquitetura.md` com camadas, fluxos e limitações | Henrique Silva e Otávio Augusto | Estilo arquitetural, camadas, fluxo de comunicação e limitações documentados | Concluído |
-| #17 | Atualizar instruções de execução no `README.md` | Henrique Silva e Otávio Augusto | Passos claros para executar `src/index.html` no navegador | Concluído |
+| #16 | Criar `docs/arquitetura/arquitetura.md` com camadas, fluxos e limitações | Henrique Silva e João Paulo | Estilo arquitetural, camadas, fluxo de comunicação e limitações documentados | Concluído |
+| #17 | Atualizar instruções de execução no `README.md` | Henrique Silva e João Paulo | Passos claros para executar `src/index.html` no navegador | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/arquitetura/arquitetura.md`
@@ -49,13 +49,13 @@ Explicitar a organização global da aplicação em camadas lógicas, responsabi
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #16, #17 — Redação de `docs/arquitetura/arquitetura.md` e atualização do `README.md` | Commits no branch `main` referentes à arquitetura e `README.md` |
-| Otávio Augusto | #16, #17 — Revisão da descrição das camadas, fluxos e limitações | Participação na validação arquitetural e documental |
+| João Paulo | #16, #17 — Revisão da descrição das camadas, fluxos e limitações | Participação na validação arquitetural e documental |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
 |------|---------------|----------|-----------------|
-| 30/10/2026 | Henrique Silva e Otávio Augusto | Formalizar a visão em camadas lógicas e registrar a volatilidade do estado em memória | Escrever `docs/arquitetura/arquitetura.md` e revisar o `README.md` |
-| 08/11/2026 | Henrique Silva e Otávio Augusto | Definir os casos de teste funcionais e de validação para a Sprint 7 | Iniciar a elaboração do plano de testes |
+| 30/10/2026 | Henrique Silva e João Paulo | Formalizar a visão em camadas lógicas e registrar a volatilidade do estado em memória | Escrever `docs/arquitetura/arquitetura.md` e revisar o `README.md` |
+| 08/11/2026 | Henrique Silva e João Paulo | Definir os casos de teste funcionais e de validação para a Sprint 7 | Iniciar a elaboração do plano de testes |
 
 ## 11. Revisao do incremento
 - O que foi concluido: Documentação arquitetural em `docs/arquitetura/arquitetura.md` e atualização do guia de execução no `README.md`.
