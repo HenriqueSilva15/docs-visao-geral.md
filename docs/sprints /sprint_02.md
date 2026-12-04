@@ -20,9 +20,9 @@ Especificar os requisitos funcionais (`RF-01` a `RF-05`) e requisitos não funci
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #4 | Especificar `RF-01` a `RF-05` e requisitos não funcionais em `docs/requisitos/requisitos.md` | Henrique Silva e Otávio Augusto | Requisitos numerados, priorizados e verificáveis com critérios de aceitação | Concluído |
-| #5 | Definir atores, histórias de usuário e fora de escopo | Henrique Silva e Otávio Augusto | Papéis de usuário, histórias vinculadas e itens excluídos documentados | Concluído |
-| #6 | Estruturar protótipo/fluxos básicos da aplicação web em `src/index.html` | Henrique Silva e Otávio Augusto | Formulários de equipe/partida e áreas de tabela de classificação e jogos criadas | Concluído |
+| #4 | Especificar `RF-01` a `RF-05` e requisitos não funcionais em `docs/requisitos/requisitos.md` | Henrique Silva e João Paulo | Requisitos numerados, priorizados e verificáveis com critérios de aceitação | Concluído |
+| #5 | Definir atores, histórias de usuário e fora de escopo | Henrique Silva e João Paulo | Papéis de usuário, histórias vinculadas e itens excluídos documentados | Concluído |
+| #6 | Estruturar protótipo/fluxos básicos da aplicação web em `src/index.html` | Henrique Silva e João Paulo | Formulários de equipe/partida e áreas de tabela de classificação e jogos criadas | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/requisitos/requisitos.md`
@@ -51,7 +51,13 @@ Especificar os requisitos funcionais (`RF-01` a `RF-05`) e requisitos não funci
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #4, #5, #6 — Redação dos requisitos e estruturação de `src/index.html` | Commits no branch `main` referentes a requisitos e interface |
-| Otávio Augusto | #4, #5, #6 — Revisão dos critérios de aceitação e validação dos fluxos | Participação na definição de escopo e conferência da entrega |
+| João Paulo | #4, #5, #6 — Revisão dos critérios de aceitação e validação dos fluxos | Participação na definição de escopo e conferência da entrega |
+
+## 10. Reunioes e acompanhamento
+| Data | Participantes | Decisoes | Encaminhamentos |
+|------|---------------|----------|-----------------|
+| 31/08/2026 | Henrique Silva e João Paulo | Consolidar o escopo em cinco requisitos funcionais centrais (`RF-01` a `RF-05`) | Escrever `docs/requisitos/requisitos.md` e montar a estrutura HTML/CSS/JS |
+| 12/09/2026 | Henrique Silva e João Paulo | Manter persistência fora do escopo inicial para focar na lógica de torneio | Avançar para a modelagem estrutural e comportamental na Sprint 3 |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
