@@ -20,9 +20,9 @@ Definir com precisão o problema da gestão de torneios esportivos amadores, est
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #1 | Definir problema e visão geral do produto (`docs/visao-geral.md`) | Henrique Silva e Otávio Augusto | Contexto, público afetado, proposta de valor e limites iniciais registrados | Concluído |
-| #2 | Configurar GitHub Project e `docs/backlog-produto.md` | Henrique Silva e Otávio Augusto | Quadro com estados definidos e backlog inicial estruturado | Concluído |
-| #3 | Criar estrutura inicial em `src/` e `README.md` | Henrique Silva e Otávio Augusto | Estrutura em `src/index.html`, instruções de execução e links principais no `README.md` | Concluído |
+| #1 | Definir problema e visão geral do produto (`docs/visao-geral.md`) | Henrique Silva e João Paulo | Contexto, público afetado, proposta de valor e limites iniciais registrados | Concluído |
+| #2 | Configurar GitHub Project e `docs/backlog-produto.md` | Henrique Silva e João Paulo | Quadro com estados definidos e backlog inicial estruturado | Concluído |
+| #3 | Criar estrutura inicial em `src/` e `README.md` | Henrique Silva e João Paulo | Estrutura em `src/index.html`, instruções de execução e links principais no `README.md` | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/visao-geral.md` e `docs/backlog-produto.md`
