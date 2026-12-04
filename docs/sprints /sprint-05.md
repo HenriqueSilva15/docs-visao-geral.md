@@ -20,7 +20,7 @@ Identificar o problema concreto de variação de regras de cálculo de pontuaç�
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #15 | Documentar e aplicar estratégia padrão (`Strategy`) | Henrique Silva e Otávio Augusto | Padrão *Strategy* implementado em `src/index.html` e documentado em `docs/padroes/padroes-de-projeto.md` | Concluído |
+| #15 | Documentar e aplicar estratégia padrão (`Strategy`) | Henrique Silva e João Paulo | Padrão *Strategy* implementado em `src/index.html` e documentado em `docs/padroes/padroes-de-projeto.md` | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/padroes/padroes-de-projeto.md`
@@ -47,13 +47,13 @@ Identificar o problema concreto de variação de regras de cálculo de pontuaç�
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #15 — Implementação de `PontosCorridosFutebolStrategy` e `TabelaClassificacaoService` e redação do documento | Commits no branch `main` referentes à Sprint 5 e `padroes-de-projeto.md` |
-| Otávio Augusto | #15 — Revisão das regras de pontuação/desempate e validação do padrão | Participação na revisão técnica e conferência do cálculo |
+| João Paulo | #15 — Revisão das regras de pontuação/desempate e validação do padrão | Participação na revisão técnica e conferência do cálculo |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
 |------|---------------|----------|-----------------|
-| 15/10/2026 | Henrique Silva e Otávio Augusto | Adotar o padrão *Strategy* para desacoplar o cálculo de pontuação do serviço de tabela | Codificar as classes em `src/index.html` e preencher `docs/padroes/padroes-de-projeto.md` |
-| 25/10/2026 | Henrique Silva e Otávio Augusto | Validar vitórias, empates e critérios de desempate na interface | Encerrar a Sprint 5 e iniciar a formalização arquitetural na Sprint 6 |
+| 15/10/2026 | Henrique Silva e João Paulo | Adotar o padrão *Strategy* para desacoplar o cálculo de pontuação do serviço de tabela | Codificar as classes em `src/index.html` e preencher `docs/padroes/padroes-de-projeto.md` |
+| 25/10/2026 | Henrique Silva e João Paulo | Validar vitórias, empates e critérios de desempate na interface | Encerrar a Sprint 5 e iniciar a formalização arquitetural na Sprint 6 |
 
 ## 11. Revisao do incremento
 - O que foi concluido: Implementação do padrão *Strategy* em `src/index.html` e documentação em `docs/padroes/padroes-de-projeto.md`.
