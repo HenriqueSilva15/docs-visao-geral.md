@@ -20,8 +20,8 @@ Representar a estrutura e o comportamento do sistema de gestão de torneios por 
 ## 4. Sprint Backlog
 | Issue | Item | Responsavel | Criterio de aceitacao | Estado |
 |------|------|-------------|-----------------------|--------|
-| #7 | Criar `docs/modelagem/modelagem.md` com entidades e fluxos | Henrique Silva e Otávio Augusto | Entidades (`Equipe`, `Partida`, serviço e estratégia) e fluxos documentados | Concluído |
-| #8 | Relacionar `RF-01` a `RF-05` aos modelos e preparar `docs/modelagem/imagens/` | Henrique Silva e Otávio Augusto | Correspondência entre requisitos e modelos registrada e pasta de imagens criada | Concluído |
+| #7 | Criar `docs/modelagem/modelagem.md` com entidades e fluxos | Henrique Silva e João Paulo | Entidades (`Equipe`, `Partida`, serviço e estratégia) e fluxos documentados | Concluído |
+| #8 | Relacionar `RF-01` a `RF-05` aos modelos e preparar `docs/modelagem/imagens/` | Henrique Silva e João Paulo | Correspondência entre requisitos e modelos registrada e pasta de imagens criada | Concluído |
 
 ## 5. Artefato central da disciplina
 - Arquivo: `docs/modelagem/modelagem.md`
@@ -49,13 +49,13 @@ Representar a estrutura e o comportamento do sistema de gestão de torneios por 
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |------------|-------------------|---------------------------|
 | Henrique Silva | #7, #8 — Elaboração da modelagem e alinhamento com `src/index.html` | Commits no branch `main` referentes a `docs/modelagem/modelagem.md` |
-| Otávio Augusto | #7, #8 — Revisão dos fluxos de domínio e rastreabilidade com requisitos | Participação na validação do modelo e da documentação |
+| João Paulo | #7, #8 — Revisão dos fluxos de domínio e rastreabilidade com requisitos | Participação na validação do modelo e da documentação |
 
 ## 10. Reunioes e acompanhamento
 | Data | Participantes | Decisoes | Encaminhamentos |
 |------|---------------|----------|-----------------|
-| 17/09/2026 | Henrique Silva e Otávio Augusto | Representar equipes, partidas, serviço de classificação e estratégia no modelo | Redigir `docs/modelagem/modelagem.md` e criar `docs/modelagem/imagens/` |
-| 26/09/2026 | Henrique Silva e Otávio Augusto | Conferir aderência entre o modelo e o código em `src/index.html` | Preparar a documentação de decisões de projeto para a Sprint 4 |
+| 17/09/2026 | Henrique Silva e João Paulo | Representar equipes, partidas, serviço de classificação e estratégia no modelo | Redigir `docs/modelagem/modelagem.md` e criar `docs/modelagem/imagens/` |
+| 26/09/2026 | Henrique Silva e João Paulo | Conferir aderência entre o modelo e o código em `src/index.html` | Preparar a documentação de decisões de projeto para a Sprint 4 |
 
 ## 11. Revisao do incremento
 - O que foi concluido: Documentação de modelagem em `docs/modelagem/modelagem.md`, diretório `docs/modelagem/imagens/` e correspondência com `src/index.html`.
